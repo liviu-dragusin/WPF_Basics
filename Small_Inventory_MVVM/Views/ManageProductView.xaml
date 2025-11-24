@@ -1,0 +1,84 @@
+﻿<UserControl x:Class="Small_Inventory_MVVM.Views.ManageProductView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"        
+             mc:Ignorable="d" >
+
+    <Viewbox Stretch="Uniform" 
+             VerticalAlignment="Center" 
+             HorizontalAlignment="Center" >
+
+        <!-- Parent Grid-->
+        <Grid Width="800" Height="350" 
+              VerticalAlignment="Center">
+
+            <!-- Column definition 25% 50% 25%-->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1*"/>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="1*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Row Definiton 8% and 92%-->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="8*"/>
+                <RowDefinition Height="92*"/>
+            </Grid.RowDefinitions>
+
+             <!-- Header Grid -->
+            <Grid Background="#FF3F3FFF" 
+                      Grid.Row="0" Grid.Column="1">
+                <TextBlock Text="Product Details"
+                           FontSize="20"
+                           FontFamily="Comic Sans MS"
+                           Foreground="White"
+                           VerticalAlignment="Center"
+                           HorizontalAlignment="Center"/>
+            </Grid>
+            
+            <!--Form Grid-->
+            <Grid Background="White"
+                  Grid.Row="1" Grid.Column="1">
+                <Border BorderBrush="#FF3F3FFF" 
+                        BorderThickness="2,0,2,2" 
+                        Padding="10,10">
+                    <StackPanel Orientation="Vertical">
+                        
+                        <!--Product Name-->
+                        <TextBlock Text="Product Name:" FontSize="15"/>
+                        <TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+
+                        <!--Quantity-->
+                        <TextBlock Text="Quantity:" Margin="0,10,0,0" FontSize="15"/>
+                        <TextBox Text="{Binding Quantity, UpdateSourceTrigger=PropertyChanged}" />
+
+                        <!--Price-->
+                        <TextBlock Text="Price:" Margin="0,10,0,0" FontSize="15"/>
+                        <TextBox Text="{Binding Price, UpdateSourceTrigger=PropertyChanged}"/>
+
+                        <!--Add button-->
+                        <Button Content="Add Product" 
+                                Height="30" 
+                                Background="#FF3F3FFF" 
+                                Foreground="White" 
+                                FontWeight="Bold"
+                                Margin="0,10,0,0"
+                                FontSize="15"
+                                Command="{Binding SubmitCommand}"/>
+
+                        <!--Back button-->
+                        <Button Content="Back" 
+                                Height="30"
+                                Margin="0,10,0,0" 
+                                Background="#FFD9534F"
+                                FontWeight="Bold"
+                                Foreground="White"
+                                FontSize="15"
+                                Command="{Binding CancelCommand}"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Grid>
+    </Viewbox>
+</UserControl>

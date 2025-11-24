@@ -1,0 +1,94 @@
+﻿<UserControl x:Class="Small_Inventory_MVVM.Views.ProductListingView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d">
+
+    <!-- ViewBox for proportional scalling with the MainWindow-->
+    <Viewbox Stretch="Uniform" 
+             VerticalAlignment="Center" 
+             HorizontalAlignment="Center" >
+
+        <Border Padding="0 10 0 10">
+            <!-- Parent Grid-->
+            <Grid Width="800" Height="450">
+
+                <!-- Column definition 25% 50% 25%-->
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="5*"/>
+                    <ColumnDefinition Width="2*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Row Definiton 8% and 92%-->
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="8*"/>
+                    <RowDefinition Height="92*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Header Grid -->
+                <Grid Background="#FF3F3FFF" 
+                      Grid.Row="0" Grid.Column="1">
+                    <TextBlock Text="Products"
+                               FontSize="20"
+                               FontFamily="Comic Sans MS"
+                               Foreground="White"
+                               VerticalAlignment="Center"
+                               HorizontalAlignment="Center"/>
+                </Grid>
+
+                <!-- DataGrid to display products -->
+                <DataGrid AutoGenerateColumns="False"
+                          CanUserAddRows="False" 
+                          BorderThickness="0"
+                          Grid.Row="1" Grid.Column="1"
+                          ItemsSource="{Binding Products}">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Width="0.5*" Header="ID" Binding="{Binding Id}" />
+                        <DataGridTextColumn Width="2*" Header="Name" Binding="{Binding Name}" />
+                        <DataGridTextColumn Width="1*" Header="Quantity" Binding="{Binding Quantity}" />
+                        <DataGridTextColumn Width="1*" Header="Price" Binding="{Binding Price}" />
+                        <DataGridTextColumn Width="1*" Header="Value" Binding="{Binding TotalValue,StringFormat=C}" />
+                    </DataGrid.Columns>
+                </DataGrid>
+                
+                <!--Manage Product Button-->
+                <Grid Grid.Row="1" Grid.Column="2"
+                      VerticalAlignment="Top"
+                      Height="40" Background="#FFF0F0F0" 
+                      Margin="10,0">
+
+                    <Button Content="Manage Product"
+                            Command="{Binding ManageProductCommand}"
+                            FontSize="16" FontWeight="Bold" 
+                            Background="#FFF0F0F0"/>
+                </Grid>
+
+                <!-- Total Inventory Value Display -->
+                <Grid Grid.Row="1" Grid.Column="2"
+                      Height="60" VerticalAlignment="Bottom"
+                      Margin="10,50">
+                    <Border  Background="#FFF0F0F0" 
+                             CornerRadius="3" Padding="8">
+                        <StackPanel>
+                            <TextBlock Text="Total Value:"
+                               FontSize="16" 
+                               FontWeight="Bold" 
+                               HorizontalAlignment="Center"/>
+
+                            <TextBlock Text="{Binding TotalInventoryValue, StringFormat=C}" 
+                               FontSize="16" 
+                               FontWeight="Bold" 
+                               Foreground="#FF007ACC" 
+                               HorizontalAlignment="Center"
+                               Margin="0,5,0,0"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+            </Grid>
+        </Border>
+    </Viewbox>
+
+</UserControl>

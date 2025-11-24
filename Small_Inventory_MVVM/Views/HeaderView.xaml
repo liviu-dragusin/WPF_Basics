@@ -1,0 +1,28 @@
+﻿<UserControl x:Class="Small_Inventory_MVVM.Views.HeaderView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d">
+
+    <Grid Background="White" >
+        
+        <!-- Viewbox for scaling -->
+        <Viewbox Stretch="Uniform" 
+                 VerticalAlignment="Center" 
+                 HorizontalAlignment="Center">
+            <StackPanel Orientation="Horizontal">
+                
+                <!-- Trimble Logo (icon) -->
+                <Image x:Name="Logo_Trimble"
+                       Source="/Assets/trimble-logo.ico"
+                       Margin="0,0,10,0" />
+                <TextBlock x:Name="Application_title" 
+                           Text="Inventory System" 
+                           FontFamily="Comic Sans MS" 
+                           VerticalAlignment="Center" 
+                           FontSize="20"/>
+            </StackPanel>
+        </Viewbox>
+    </Grid>
+</UserControl>
