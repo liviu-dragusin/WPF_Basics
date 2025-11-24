@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proiecte_Trimble\\Wpf_basics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74967B34-183F-4831-A2B1-B4DA6F72A511}|Wpf_basics\\Wpf_basics.csproj|c:\\proiecte_trimble\\wpf_basics\\wpf_basics\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74967B34-183F-4831-A2B1-B4DA6F72A511}|Wpf_basics\\Wpf_basics.csproj|solutionrelative:wpf_basics\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74967B34-183F-4831-A2B1-B4DA6F72A511}|Wpf_basics\\Wpf_basics.csproj|c:\\proiecte_trimble\\wpf_basics\\wpf_basics\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74967B34-183F-4831-A2B1-B4DA6F72A511}|Wpf_basics\\Wpf_basics.csproj|solutionrelative:wpf_basics\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F32342A-4690-4903-A935-46EDEAB5386B}|Wpf_basics.Tests\\Wpf_basics.Tests.csproj|c:\\proiecte_trimble\\wpf_basics\\wpf_basics.tests\\wpf_basics.tests.csproj||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{6F32342A-4690-4903-A935-46EDEAB5386B}|Wpf_basics.Tests\\Wpf_basics.Tests.csproj|solutionrelative:wpf_basics.tests\\wpf_basics.tests.csproj||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Wpf_basics.Tests.csproj",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\Wpf_basics\\Wpf_basics.Tests\\Wpf_basics.Tests.csproj",
+              "RelativeDocumentMoniker": "Wpf_basics.Tests\\Wpf_basics.Tests.csproj",
+              "ToolTip": "C:\\Proiecte_Trimble\\Wpf_basics\\Wpf_basics.Tests\\Wpf_basics.Tests.csproj",
+              "RelativeToolTip": "Wpf_basics.Tests\\Wpf_basics.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T13:59:13.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\Wpf_basics\\Wpf_basics\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Wpf_basics\\MainWindow.xaml",
+              "ToolTip": "C:\\Proiecte_Trimble\\Wpf_basics\\Wpf_basics\\MainWindow.xaml",
+              "RelativeToolTip": "Wpf_basics\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T09:11:24.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\Wpf_basics\\Wpf_basics\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Wpf_basics\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\Wpf_basics\\Wpf_basics\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Wpf_basics\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T09:11:22.436Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
