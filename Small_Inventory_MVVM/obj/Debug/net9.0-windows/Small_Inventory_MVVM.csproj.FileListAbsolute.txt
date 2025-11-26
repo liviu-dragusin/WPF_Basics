@@ -3,17 +3,18 @@ C:\Proiecte_Trimble\Small_Inventory_MVVM\bin\Debug\net9.0-windows\Small_Inventor
 C:\Proiecte_Trimble\Small_Inventory_MVVM\bin\Debug\net9.0-windows\Small_Inventory_MVVM.runtimeconfig.json
 C:\Proiecte_Trimble\Small_Inventory_MVVM\bin\Debug\net9.0-windows\Small_Inventory_MVVM.dll
 C:\Proiecte_Trimble\Small_Inventory_MVVM\bin\Debug\net9.0-windows\Small_Inventory_MVVM.pdb
+C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\HeaderView.baml
+C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\ManageProductView.baml
+C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\ProductListingView.baml
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\MainWindow.g.cs
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\HeaderView.g.cs
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\ManageProductView.g.cs
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\ProductListingView.g.cs
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\App.g.cs
+C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Small_Inventory_MVVM_MarkupCompile.cache
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Small_Inventory_MVVM_MarkupCompile.lref
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\MainWindow.baml
-C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\HeaderView.baml
-C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\ManageProductView.baml
-C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Views\ProductListingView.baml
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Small_Inventory_MVVM.g.resources
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Small_Inventory_MVVM.GeneratedMSBuildEditorConfig.editorconfig
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Small_Inventory_MVVM.AssemblyInfoInputs.cache
@@ -24,4 +25,3 @@ C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\refint\Small_I
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Small_Inventory_MVVM.pdb
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\Small_Inventory_MVVM.genruntimeconfig.cache
 C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\ref\Small_Inventory_MVVM.dll
-C:\Proiecte_Trimble\Small_Inventory_MVVM\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs

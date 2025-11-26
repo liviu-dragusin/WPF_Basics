@@ -9,6 +9,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Small_Inventory_MVVM.Tests\**" />
+    <EmbeddedResource Remove="Small_Inventory_MVVM.Tests\**" />
+    <None Remove="Small_Inventory_MVVM.Tests\**" />
+    <Page Remove="Small_Inventory_MVVM.Tests\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Remove="Assets\trimble-logo.ico" />
   </ItemGroup>
 

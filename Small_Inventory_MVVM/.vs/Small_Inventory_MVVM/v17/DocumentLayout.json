@@ -1,85 +1,85 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\",
+  "WorkspaceRootPath": "C:\\prod\\activity\\Small_Inventory_MVVM\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\stores\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\stores\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:stores\\navigationstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\commands\\coomandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\commands\\coomandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:commands\\coomandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\commands\\loadproductscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\commands\\loadproductscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:commands\\loadproductscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\commands\\mapscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\commands\\mapscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:commands\\mapscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\commands\\addproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\commands\\addproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:commands\\addproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\models\\valueofproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\models\\valueofproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:models\\valueofproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\models\\productid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\models\\productid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:models\\productid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\stores\\productsstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\stores\\productsstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:stores\\productsstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\viewmodels\\productlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\viewmodels\\productlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:viewmodels\\productlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\viewmodels\\productmanageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\viewmodels\\productmanageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:viewmodels\\productmanageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\views\\headerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\views\\headerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:views\\headerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\views\\productlistingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\views\\productlistingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:views\\productlistingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\views\\manageproductview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\views\\manageproductview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:views\\manageproductview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\commands\\asynccommandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\commands\\asynccommandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:commands\\asynccommandbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\prod\\activity\\small_inventory_mvvm\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -96,11 +96,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "NavigationStore.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Stores\\NavigationStore.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Stores\\NavigationStore.cs",
               "RelativeDocumentMoniker": "Stores\\NavigationStore.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Stores\\NavigationStore.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Stores\\NavigationStore.cs",
               "RelativeToolTip": "Stores\\NavigationStore.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-24T08:18:49.5Z",
               "EditorCaption": ""
@@ -109,190 +109,176 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "ValueOfProduct.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\ValueOfProduct.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Models\\ValueOfProduct.cs",
               "RelativeDocumentMoniker": "Models\\ValueOfProduct.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\ValueOfProduct.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Models\\ValueOfProduct.cs",
               "RelativeToolTip": "Models\\ValueOfProduct.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T08:16:30.129Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-24T08:16:30.129Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "ProductID.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\ProductID.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Models\\ProductID.cs",
               "RelativeDocumentMoniker": "Models\\ProductID.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\ProductID.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Models\\ProductID.cs",
               "RelativeToolTip": "Models\\ProductID.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T08:16:27.386Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-24T08:16:27.386Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "ProductsStore.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Stores\\ProductsStore.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Stores\\ProductsStore.cs",
               "RelativeDocumentMoniker": "Stores\\ProductsStore.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Stores\\ProductsStore.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Stores\\ProductsStore.cs",
               "RelativeToolTip": "Stores\\ProductsStore.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T08:15:40.646Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-24T08:15:40.646Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "AddProductCommand.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\AddProductCommand.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\AddProductCommand.cs",
               "RelativeDocumentMoniker": "Commands\\AddProductCommand.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\AddProductCommand.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\AddProductCommand.cs",
               "RelativeToolTip": "Commands\\AddProductCommand.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAWwBMAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:15:46.997Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:15:46.997Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "MapsCommand.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\MapsCommand.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\MapsCommand.cs",
               "RelativeDocumentMoniker": "Commands\\MapsCommand.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\MapsCommand.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\MapsCommand.cs",
               "RelativeToolTip": "Commands\\MapsCommand.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:33:18.585Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:33:18.585Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "LoadProductsCommand.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\LoadProductsCommand.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\LoadProductsCommand.cs",
               "RelativeDocumentMoniker": "Commands\\LoadProductsCommand.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\LoadProductsCommand.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\LoadProductsCommand.cs",
               "RelativeToolTip": "Commands\\LoadProductsCommand.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:13:09.993Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:13:09.993Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "CoomandBase.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\CoomandBase.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\CoomandBase.cs",
               "RelativeDocumentMoniker": "Commands\\CoomandBase.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\CoomandBase.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\CoomandBase.cs",
               "RelativeToolTip": "Commands\\CoomandBase.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:33:15.178Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:33:15.178Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "ProductManageViewModel.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\ProductManageViewModel.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\ProductManageViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\ProductManageViewModel.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\ProductManageViewModel.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\ProductManageViewModel.cs",
               "RelativeToolTip": "ViewModels\\ProductManageViewModel.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAYwCUAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:14:20.476Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:14:20.476Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "MainViewModel.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\MainViewModel.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\MainViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\MainViewModel.cs",
               "RelativeToolTip": "ViewModels\\MainViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T08:13:39.811Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-24T08:13:39.811Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "ViewModelBase.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\ViewModelBase.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\ViewModelBase.cs",
               "RelativeDocumentMoniker": "ViewModels\\ViewModelBase.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\ViewModelBase.cs",
               "RelativeToolTip": "ViewModels\\ViewModelBase.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-24T08:13:50.648Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-24T08:13:50.648Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "ProductListViewModel.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\ProductListViewModel.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\ProductListViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\ProductListViewModel.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\ViewModels\\ProductListViewModel.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\ViewModels\\ProductListViewModel.cs",
               "RelativeToolTip": "ViewModels\\ProductListViewModel.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAswBoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:13:27.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:13:27.544Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\Product.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Models\\Product.cs",
               "RelativeDocumentMoniker": "Models\\Product.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\Product.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Models\\Product.cs",
               "RelativeToolTip": "Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:30:13.449Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:30:13.449Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\App.xaml.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\App.xaml.cs",
               "RelativeDocumentMoniker": "App.xaml.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\App.xaml.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\App.xaml.cs",
               "RelativeToolTip": "App.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T10:13:34.855Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:13:34.855Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "HeaderView.xaml",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Views\\HeaderView.xaml",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Views\\HeaderView.xaml",
               "RelativeDocumentMoniker": "Views\\HeaderView.xaml",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Views\\HeaderView.xaml",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Views\\HeaderView.xaml",
               "RelativeToolTip": "Views\\HeaderView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-24T07:40:42.503Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-24T07:40:42.503Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -302,33 +288,31 @@
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\MainWindow.xaml",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-21T10:18:42.068Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:18:42.068Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "ProductListingView.xaml",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Views\\ProductListingView.xaml",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Views\\ProductListingView.xaml",
               "RelativeDocumentMoniker": "Views\\ProductListingView.xaml",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Views\\ProductListingView.xaml",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Views\\ProductListingView.xaml",
               "RelativeToolTip": "Views\\ProductListingView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-21T10:29:27.259Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:29:27.259Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
               "Title": "AsyncCommandBase.cs",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\AsyncCommandBase.cs",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\AsyncCommandBase.cs",
               "RelativeDocumentMoniker": "Commands\\AsyncCommandBase.cs",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Commands\\AsyncCommandBase.cs",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Commands\\AsyncCommandBase.cs",
               "RelativeToolTip": "Commands\\AsyncCommandBase.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -338,13 +322,12 @@
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "ManageProductView.xaml",
-              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Views\\ManageProductView.xaml",
+              "DocumentMoniker": "C:\\prod\\activity\\Small_Inventory_MVVM\\Views\\ManageProductView.xaml",
               "RelativeDocumentMoniker": "Views\\ManageProductView.xaml",
-              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Views\\ManageProductView.xaml",
+              "ToolTip": "C:\\prod\\activity\\Small_Inventory_MVVM\\Views\\ManageProductView.xaml",
               "RelativeToolTip": "Views\\ManageProductView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-21T10:23:53.973Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-21T10:23:53.973Z"
             }
           ]
         }

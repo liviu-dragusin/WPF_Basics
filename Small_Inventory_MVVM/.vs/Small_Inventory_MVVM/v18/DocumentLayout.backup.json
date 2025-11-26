@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0380E538-864E-4F18-88D2-E85F4601B8F3}|Small_Inventory_MVVM.Tests\\Small_Inventory_MVVM.Tests.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\small_inventory_mvvm.tests\\models\\productidtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0380E538-864E-4F18-88D2-E85F4601B8F3}|Small_Inventory_MVVM.Tests\\Small_Inventory_MVVM.Tests.csproj|solutionrelative:small_inventory_mvvm.tests\\models\\productidtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\models\\productid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:models\\productid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7324307F-5541-4EFE-8DDD-AD3C5D0A7161}|Small_Inventory_MVVM.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0380E538-864E-4F18-88D2-E85F4601B8F3}|Small_Inventory_MVVM.Tests\\Small_Inventory_MVVM.Tests.csproj|c:\\proiecte_trimble\\small_inventory_mvvm\\small_inventory_mvvm.tests\\models\\productconstructortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0380E538-864E-4F18-88D2-E85F4601B8F3}|Small_Inventory_MVVM.Tests\\Small_Inventory_MVVM.Tests.csproj|solutionrelative:small_inventory_mvvm.tests\\models\\productconstructortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 36,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 131,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:03:47.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductID.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\ProductID.cs",
+              "RelativeDocumentMoniker": "Models\\ProductID.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Models\\ProductID.cs",
+              "RelativeToolTip": "Models\\ProductID.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:01:46.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductIdTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Small_Inventory_MVVM.Tests\\Models\\ProductIdTests.cs",
+              "RelativeDocumentMoniker": "Small_Inventory_MVVM.Tests\\Models\\ProductIdTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Small_Inventory_MVVM.Tests\\Models\\ProductIdTests.cs",
+              "RelativeToolTip": "Small_Inventory_MVVM.Tests\\Models\\ProductIdTests.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:53:25.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductConstructorTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Small_Inventory_MVVM.Tests\\Models\\ProductConstructorTests.cs",
+              "RelativeDocumentMoniker": "Small_Inventory_MVVM.Tests\\Models\\ProductConstructorTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\Small_Inventory_MVVM\\Small_Inventory_MVVM.Tests\\Models\\ProductConstructorTests.cs",
+              "RelativeToolTip": "Small_Inventory_MVVM.Tests\\Models\\ProductConstructorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:35:39.778Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
