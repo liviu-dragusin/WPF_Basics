@@ -1,0 +1,76 @@
+﻿<Window x:Class="proiect_tip_consola__MVVM_production.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:proiect_tip_consola__MVVM_production"
+        mc:Ignorable="d"
+        Title="Proiect menu" Height="250" Width="600">
+
+
+    <Grid>
+
+        <!-- Define two rows -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="9*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Title -->
+        <Viewbox Grid.Row="0">
+            <TextBlock Text="Student Management System" 
+                   FontSize="20" FontWeight="Bold" 
+                   HorizontalAlignment="Center" />
+        </Viewbox>
+
+        <Grid Grid.Row="1">
+
+            <!-- Define two columns -->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Menu Section -->
+            <Viewbox Grid.Column="0">
+                <StackPanel Margin="40,20"
+                            Width="230">
+
+                    <!-- Menu Title -->
+                    <TextBlock Text="Menu" 
+                               FontSize="20" FontWeight="Bold" 
+                               HorizontalAlignment="Center" Margin="0,0,0,20"/>
+                    <!-- Menu Buttons -->
+                    <StackPanel Orientation="Vertical">
+                        <Button Content="Add Student"                   Command="{Binding AddStudentCommand}"/>
+                        <Button Content="Display Students"              Command="{Binding DisplayStudentsCommand}"/>
+                        <Button Content="Export the list of Students"   Command="{Binding ExportTheListOfStudentsCommand}"/>
+                        <Button Content="Exit"                          Command="{Binding ExitCommand}"/>
+                    </StackPanel>
+
+                </StackPanel>
+            </Viewbox>
+
+            <!-- Student Details Section -->
+            <Viewbox Grid.Column="1">
+                <StackPanel Orientation="Vertical"
+                            Margin="40,20"
+                            Width="230">
+
+                    <!--Student Name-->
+                    <TextBlock Text="Student Name:" FontSize="15"/>
+                    <TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+
+                    <!--Student Grade-->
+                    <TextBlock Text="Grade:" Margin="0,10,0,0" FontSize="15"/>
+                    <TextBox Text="{Binding GradeInput, UpdateSourceTrigger=PropertyChanged}" />
+
+                    <!-- File Path -->
+                    <TextBlock Text="File Path:" Margin="0,10,0,0" FontSize="15"/>
+                    <TextBox Text="{Binding FilePath, UpdateSourceTrigger=PropertyChanged}" />
+
+                </StackPanel>
+            </Viewbox>
+        </Grid>
+    </Grid>
+</Window>

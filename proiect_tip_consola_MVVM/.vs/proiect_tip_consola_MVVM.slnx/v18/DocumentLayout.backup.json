@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7173FCC-8692-4B55-3AC6-A15785DA32DD}|proiect_tip_consola__MVVM_production\\proiect_tip_consola__MVVM_production.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola__mvvm_production\\store\\studentsstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7173FCC-8692-4B55-3AC6-A15785DA32DD}|proiect_tip_consola__MVVM_production\\proiect_tip_consola__MVVM_production.csproj|solutionrelative:proiect_tip_consola__mvvm_production\\store\\studentsstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7173FCC-8692-4B55-3AC6-A15785DA32DD}|proiect_tip_consola__MVVM_production\\proiect_tip_consola__MVVM_production.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola__mvvm_production\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7173FCC-8692-4B55-3AC6-A15785DA32DD}|proiect_tip_consola__MVVM_production\\proiect_tip_consola__MVVM_production.csproj|solutionrelative:proiect_tip_consola__mvvm_production\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\proiect_tip_consola_mvvm_tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\proiect_tip_consola_mvvm_tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\commands\\exportthelistofstudentscommandtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\commands\\exportthelistofstudentscommandtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\viewmodels\\displaystudentsviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\viewmodels\\displaystudentsviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\viewmodels\\mainviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\viewmodels\\mainviewmodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\store\\studentsstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\store\\studentsstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\models\\studenttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\models\\studenttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\commands\\exitcommandtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\commands\\exitcommandtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\commands\\commandbasetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\commands\\commandbasetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\viewmodels\\viewmodelbasetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\viewmodels\\viewmodelbasetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|c:\\proiecte_trimble\\proiect_tip_consola_mvvm\\proiect_tip_consola_mvvm_tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{9B882543-A61D-496B-BB52-C4B64F798D29}|proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj|solutionrelative:proiect_tip_consola_mvvm_tests\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 7,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 21,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsStore.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola__MVVM_production\\Store\\StudentsStore.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola__MVVM_production\\Store\\StudentsStore.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola__MVVM_production\\Store\\StudentsStore.cs",
+              "RelativeToolTip": "proiect_tip_consola__MVVM_production\\Store\\StudentsStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:28:14.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola__MVVM_production\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola__MVVM_production\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola__MVVM_production\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "proiect_tip_consola__MVVM_production\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:28:02.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\README.md",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\README.md",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\README.md",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-27T12:27:00.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ViewModelBaseTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\ViewModels\\ViewModelBaseTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\ViewModels\\ViewModelBaseTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\ViewModels\\ViewModelBaseTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\ViewModels\\ViewModelBaseTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:23:43.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CommandBaseTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Commands\\CommandBaseTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\Commands\\CommandBaseTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Commands\\CommandBaseTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\Commands\\CommandBaseTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:23:25.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExportTheListOfStudentsCommandTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Commands\\ExportTheListOfStudentsCommandTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\Commands\\ExportTheListOfStudentsCommandTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Commands\\ExportTheListOfStudentsCommandTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\Commands\\ExportTheListOfStudentsCommandTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:22:56.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DisplayStudentsViewModelTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\ViewModels\\DisplayStudentsViewModelTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\ViewModels\\DisplayStudentsViewModelTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\ViewModels\\DisplayStudentsViewModelTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\ViewModels\\DisplayStudentsViewModelTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:22:20.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "proiect_tip_consola_MVVM_tests",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\proiect_tip_consola_MVVM_tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-27T12:20:41.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModelTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\ViewModels\\MainViewModelTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\ViewModels\\MainViewModelTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\ViewModels\\MainViewModelTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\ViewModels\\MainViewModelTests.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:22:07.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentsStoreTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Store\\StudentsStoreTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\Store\\StudentsStoreTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Store\\StudentsStoreTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\Store\\StudentsStoreTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:21:48.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExitCommandTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Commands\\ExitCommandTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\Commands\\ExitCommandTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Commands\\ExitCommandTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\Commands\\ExitCommandTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:22:32.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentTests.cs",
+              "DocumentMoniker": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Models\\StudentTests.cs",
+              "RelativeDocumentMoniker": "proiect_tip_consola_MVVM_tests\\Models\\StudentTests.cs",
+              "ToolTip": "C:\\Proiecte_Trimble\\proiect_tip_consola_MVVM\\proiect_tip_consola_MVVM_tests\\Models\\StudentTests.cs",
+              "RelativeToolTip": "proiect_tip_consola_MVVM_tests\\Models\\StudentTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T12:21:35.4Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
